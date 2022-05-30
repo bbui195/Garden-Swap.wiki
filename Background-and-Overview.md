@@ -2,7 +2,7 @@ Garden Swap
 
 ## Background and Overview
 
-Organic produce have seen an increase in demand in recent years. However, organic produce can be quite costly at the farmer's market/supermarket.  A solution to this is to grow your own produce, but managing all the different crops and space can be an issue.
+Organic produce have seen an increase in demand in recent years. However, organic produce can be costly at the farmer's market/supermarket.  A solution to this is to grow your own produce, but managing all the different crops and space can be an issue.
 
 Garden Swap was built to solve this challenge by collaborating with other crop growers in your area.  User's will be able to share, buy, or give away their crops with people in their community.   
 
