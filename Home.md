@@ -8,4 +8,4 @@ Garden Swap is an app that lets you share, buy, or give away the crops that you 
 
 [Group Members and Work Breakdown](https://github.com/bbui195/Garden-Swap/wiki/Group-Members-&-Work-Breakdown)
 
-[Technologies & Technical Challenges](#)
+[Technologies & Technical Challenges](https://github.com/bbui195/Garden-Swap/wiki/Technologies-&-Technical-Challenges)
