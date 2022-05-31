@@ -20,7 +20,8 @@ Once back end engineers have successfully set up the backend schemas and routes 
 ## Tables Needed
 * Users: username, password, profile_pic_url, rating
 * Listings: title, body, photo_urls, price, location, category
-* 
+* Messages: sender_id, receiver_id, body
+* Reviews: author_id, profile_id, body, rating
 
 
  
