@@ -16,5 +16,12 @@
 * John Gardner - Will be working on Express and MongoDB utilization.
 
 Once back end engineers have successfully set up the backend schemas and routes they will assist the frontend to polish the application.
+
+## Tables Needed
+* Users: username, password, profile_pic_url, rating
+* Listings: title, body, photo_urls, price, location, category
+* 
+
+
  
 
