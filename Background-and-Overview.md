@@ -15,3 +15,5 @@ We will need to:
 [Listing Index Page Wireframe](https://wireframe.cc/KixehC)
 
 [Category Index Page Wireframe](https://wireframe.cc/bu5Kow)
+
+[Listing Show Page Wireframe](https://wireframe.cc/OKhbMB)
