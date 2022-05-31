@@ -17,3 +17,7 @@ We will need to:
 [Category Index Page Wireframe](https://wireframe.cc/bu5Kow)
 
 [Listing Show Page Wireframe](https://wireframe.cc/OKhbMB)
+
+[User Profile Page](https://wireframe.cc/UOF7MG)
+
+[Messaging Page Wireframe](https://wireframe.cc/usan8J)
