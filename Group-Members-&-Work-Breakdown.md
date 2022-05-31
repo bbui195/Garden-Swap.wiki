@@ -23,6 +23,8 @@ Once back end engineers have successfully set up the backend schemas and routes 
 * Messages: sender_id, receiver_id, body
 * Reviews: author_id, profile_id, body, rating
 
+Categories: Fruit, Vegetables, Nuts, Dairy, Meats, Grains
+
 
  
 
