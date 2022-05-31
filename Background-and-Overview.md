@@ -13,3 +13,5 @@ We will need to:
 4. Have the ability to rate users 
 
 [Listing Index Page Wireframe](https://wireframe.cc/KixehC)
+
+[Category Index Page Wireframe](https://wireframe.cc/bu5Kow)
